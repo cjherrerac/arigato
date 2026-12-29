@@ -1,13 +1,13 @@
 /* Configuración general de estilos para el cuerpo de la página */
 body {
-	background-color: #f2f0ea;
+	background-color: #34a0a4;
 	font-family: Georgia, "Times New Roman", Times, serif;
 	color: #1a1a1a;
 }
 
 /* Estilo para el título principal */
 h1 {
-	color: #5b9b8e;
+	color: #023047;
 	font-size: 2.5rem;
 }
 
